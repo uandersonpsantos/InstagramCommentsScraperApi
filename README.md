@@ -1,5 +1,9 @@
 # 📸 Instagram Comments Scraper — via API
 
+> 🇧🇷 [Português](#português) | 🇺🇸 [English](#english)
+
+## Português
+
 Scraper de comentários do Instagram que funciona **100% via API interna**, sem necessidade de login, sem Selenium, sem browser automatizado. Rápido, leve e direto ao ponto.
 
 ---
@@ -109,6 +113,8 @@ usuario3:Parabéns!
 
 ---
 ---
+
+## English
 
 # 📸 Instagram Comments Scraper — via API
 
