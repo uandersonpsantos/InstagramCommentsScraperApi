@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📸 Instagram Comments Scraper — via API
 
 Scraper de comentários do Instagram que funciona **100% via API interna**, sem necessidade de login, sem Selenium, sem browser automatizado. Rápido, leve e direto ao ponto.
@@ -218,3 +219,7 @@ user3:Congratulations!
 > This project was developed **exclusively for educational and study purposes**.  
 > The author **takes no responsibility** for misuse, abuse, or any violation of [Instagram's Terms of Use](https://help.instagram.com/581066165581870).  
 > Use responsibly.
+=======
+# InstagramCommentsScraperApi
+Instagram comments scraper using the internal GraphQL API — no login, no Selenium, fast and lightweight. 🔍
+>>>>>>> 8e4568964e222df704527e9764543102f32d9108
